@@ -205,6 +205,23 @@
 }
 
 </style>
+			<style id="overflow-fix">
+				/* Fix text overflow issues */
+				body, bodycopy, column-unit, .page-content {
+					overflow-wrap: break-word;
+					word-wrap: break-word;
+					word-break: break-word;
+					hyphens: auto;
+				}
+				bodycopy {
+					max-width: 100%;
+					overflow: hidden;
+				}
+				column-unit {
+					max-width: 100%;
+					overflow: hidden;
+				}
+			</style>
 			</head>
 	<body style="" class="home"><customhtml></customhtml><style>html {
 	--mobile-scale: 1.4;
